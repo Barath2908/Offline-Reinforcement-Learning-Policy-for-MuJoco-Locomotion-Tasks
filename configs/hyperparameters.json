@@ -1,0 +1,49 @@
+{
+  "training": {
+    "n_behavior_steps": 100000,
+    "n_offline_steps": 100000,
+    "n_steps_per_epoch": 10000,
+    "n_eval_episodes": 20,
+    "batch_size": 256
+  },
+  "algorithms": {
+    "iql": {
+      "actor_learning_rate": 3e-4,
+      "critic_learning_rate": 3e-4,
+      "expectile": 0.7,
+      "weight_temp": 3.0,
+      "reference": "Kostrikov et al., ICLR 2022"
+    },
+    "td3_bc": {
+      "actor_learning_rate": 3e-4,
+      "critic_learning_rate": 3e-4,
+      "alpha": 2.5,
+      "reference": "Fujimoto & Gu, NeurIPS 2021"
+    },
+    "sac_n": {
+      "actor_learning_rate": 3e-4,
+      "critic_learning_rate": 3e-4,
+      "n_critics": 10,
+      "reference": "An et al., NeurIPS 2021"
+    },
+    "cql": {
+      "actor_learning_rate": 1e-4,
+      "critic_learning_rate": 3e-4,
+      "alpha": 10.0,
+      "n_action_samples": 10,
+      "reference": "Kumar et al., NeurIPS 2020"
+    },
+    "rebrac": {
+      "actor_learning_rate": 3e-4,
+      "critic_learning_rate": 3e-4,
+      "note": "Requires d3rlpy >= 2.6.0",
+      "reference": "Tarasov et al., NeurIPS 2023"
+    }
+  },
+  "environments": [
+    "Walker2d-v4",
+    "HalfCheetah-v4",
+    "Hopper-v4",
+    "Ant-v4"
+  ]
+}

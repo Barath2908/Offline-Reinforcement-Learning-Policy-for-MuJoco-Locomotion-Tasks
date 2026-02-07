@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Experiment outputs
+runs/
+logs/
+wandb/
+checkpoints/
+outputs/
+results/
+data/
+datasets/
+
+# OS / IDE
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
